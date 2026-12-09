@@ -1,0 +1,161 @@
+{
+  "source": "https://handong-festival-guide.netlify.app/#/booths",
+  "drawing": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240628996&bidPbancOrdNo=000&fileSeq=23&fileType=&prcmBsneSeCd=07#page=3",
+  "buildings": [
+    {
+      "id": "HDH",
+      "name": "Hyundong",
+      "floors": 4,
+      "bounds": [
+        418,
+        103,
+        238,
+        173
+      ],
+      "path": "M418 124H504V103H566V124H656V276H594V200L418 190Z",
+      "pin": [
+        530,
+        163
+      ],
+      "aliases": []
+    },
+    {
+      "id": "NHM",
+      "name": "Nehemiah",
+      "floors": 4,
+      "bounds": [
+        190,
+        228,
+        175,
+        114
+      ],
+      "path": "M190 310H338V228H365V342H190Z",
+      "pin": [
+        279,
+        326
+      ],
+      "aliases": [
+        "NMH"
+      ]
+    },
+    {
+      "id": "NTH",
+      "name": "Newton",
+      "floors": 4,
+      "bounds": [
+        82,
+        442,
+        290,
+        48
+      ],
+      "path": "M82 442H372V490H82Z",
+      "pin": [
+        230,
+        466
+      ],
+      "aliases": []
+    },
+    {
+      "id": "ANH",
+      "name": "All-Nations Hall",
+      "floors": 4,
+      "bounds": [
+        82,
+        490,
+        78,
+        135
+      ],
+      "path": "M82 490H160V625H82Z",
+      "pin": [
+        121,
+        558
+      ],
+      "aliases": []
+    },
+    {
+      "id": "OH",
+      "name": "Ohseuk",
+      "floors": 4,
+      "bounds": [
+        308,
+        520,
+        56,
+        160
+      ],
+      "path": "M308 520H364V680H308Z",
+      "pin": [
+        336,
+        593
+      ],
+      "aliases": []
+    },
+    {
+      "id": "CSH",
+      "name": "Cornerstone Hall",
+      "floors": 4,
+      "bounds": [
+        186,
+        636,
+        102,
+        72
+      ],
+      "path": "M186 636H288V708H186Z",
+      "pin": [
+        237,
+        673
+      ],
+      "aliases": []
+    },
+    {
+      "id": "SU",
+      "name": "Student Union",
+      "floors": 2,
+      "bounds": [
+        682,
+        518,
+        242,
+        128
+      ],
+      "path": "M682 570H752A52 52 0 0 1 856 570H924V646H682Z",
+      "pin": [
+        806,
+        604
+      ],
+      "aliases": []
+    },
+    {
+      "id": "WB",
+      "name": "Welfare Building",
+      "floors": 2,
+      "bounds": [
+        986,
+        538,
+        106,
+        96
+      ],
+      "path": "M986 538H1092V634H986Z",
+      "pin": [
+        1039,
+        585
+      ],
+      "aliases": []
+    },
+    {
+      "id": "EBEN",
+      "name": "Ebenezer Hall",
+      "floors": 3,
+      "bounds": [
+        1216,
+        153,
+        92,
+        42
+      ],
+      "path": "M1216 153H1308V195H1216Z",
+      "pin": [
+        1262,
+        174
+      ],
+      "aliases": []
+    }
+  ]
+}
